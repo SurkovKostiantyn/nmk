@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 330" font-family="Segoe UI, Arial, sans-serif">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker>
+  </defs>
+  <rect width="900" height="330" fill="#ffffff"/>
+  <text x="450" y="28" text-anchor="middle" font-size="18" font-weight="700" fill="#0f172a">Чотири області роботи з Git</text>
+  <rect x="20" y="45" width="640" height="210" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-dasharray="6 4"/>
+  <text x="340" y="68" text-anchor="middle" font-size="14" fill="#64748b">ваш комп’ютер</text>
+  <g text-anchor="middle">
+    <rect x="40" y="85" width="180" height="90" rx="10" fill="#eff6ff" stroke="#3b82f6" stroke-width="2"/>
+    <text x="130" y="118" font-size="16" font-weight="700" fill="#1e3a8a">Робочий каталог</text>
+    <text x="130" y="142" font-size="13" fill="#334155">файли, які ви</text>
+    <text x="130" y="160" font-size="13" fill="#334155">редагуєте</text>
+    <rect x="250" y="85" width="180" height="90" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+    <text x="340" y="118" font-size="16" font-weight="700" fill="#92400e">Індекс (staging)</text>
+    <text x="340" y="142" font-size="13" fill="#334155">зміни, підготовлені</text>
+    <text x="340" y="160" font-size="13" fill="#334155">до коміту</text>
+    <rect x="460" y="85" width="180" height="90" rx="10" fill="#ecfdf5" stroke="#10b981" stroke-width="2"/>
+    <text x="550" y="118" font-size="16" font-weight="700" fill="#065f46">Локальний</text>
+    <text x="550" y="138" font-size="16" font-weight="700" fill="#065f46">репозиторій</text>
+    <text x="550" y="160" font-size="13" fill="#334155">історія комітів (.git)</text>
+    <rect x="700" y="85" width="180" height="90" rx="10" fill="#ede9fe" stroke="#8b5cf6" stroke-width="2"/>
+    <text x="790" y="118" font-size="16" font-weight="700" fill="#4c1d95">Віддалений</text>
+    <text x="790" y="138" font-size="16" font-weight="700" fill="#4c1d95">репозиторій</text>
+    <text x="790" y="160" font-size="13" fill="#334155">GitHub (origin)</text>
+  </g>
+  <g stroke="#334155" stroke-width="2" marker-end="url(#a)">
+    <line x1="222" y1="115" x2="248" y2="115"/>
+    <line x1="432" y1="115" x2="458" y2="115"/>
+    <line x1="642" y1="115" x2="698" y2="115"/>
+    <path d="M790,180 L790,285 L130,285 L130,180" fill="none"/>
+    <path d="M550,178 L550,230 L135,230 L135,180" fill="none" stroke-dasharray="5 4"/>
+  </g>
+  <g font-family="Consolas, 'Courier New', monospace" font-size="14" font-weight="700" text-anchor="middle">
+    <text x="235" y="205" fill="#92400e">git add</text>
+    <text x="445" y="205" fill="#065f46">git commit</text>
+    <text x="670" y="105" fill="#4c1d95">push</text>
+    <text x="350" y="222" fill="#475569">git switch / git restore</text>
+    <text x="460" y="305" fill="#4c1d95">git pull · git clone</text>
+  </g>
+</svg>

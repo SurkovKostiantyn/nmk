@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 250" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="900" height="250" fill="#ffffff"/>
+  <text x="450" y="28" text-anchor="middle" font-size="18" font-weight="700" fill="#0f172a">Робота в окремій гілці та злиття</text>
+  <line x1="80" y1="90" x2="800" y2="90" stroke="#3b82f6" stroke-width="4"/>
+  <path d="M260,90 C300,90 300,170 340,170 L560,170 C620,170 620,90 680,90" fill="none" stroke="#10b981" stroke-width="4"/>
+  <g stroke-width="3" fill="#ffffff">
+    <circle cx="100" cy="90" r="16" stroke="#3b82f6"/>
+    <circle cx="180" cy="90" r="16" stroke="#3b82f6"/>
+    <circle cx="260" cy="90" r="16" stroke="#3b82f6"/>
+    <circle cx="380" cy="170" r="16" stroke="#10b981"/>
+    <circle cx="500" cy="170" r="16" stroke="#10b981"/>
+    <circle cx="460" cy="90" r="16" stroke="#3b82f6"/>
+    <circle cx="680" cy="90" r="18" stroke="#0f172a" fill="#e0f2fe"/>
+  </g>
+  <g font-family="Consolas, 'Courier New', monospace" font-size="12" text-anchor="middle" fill="#1e293b">
+    <text x="100" y="94">a1</text><text x="180" y="94">b2</text><text x="260" y="94">c3</text>
+    <text x="380" y="174">d4</text><text x="500" y="174">e5</text><text x="460" y="94">f6</text><text x="680" y="94">g7</text>
+  </g>
+  <g font-size="13" fill="#334155" text-anchor="middle">
+    <text x="100" y="60">README</text>
+    <text x="180" y="60">структура</text>
+    <text x="260" y="60">стилі</text>
+    <text x="460" y="60">виправлення</text>
+    <text x="680" y="60">коміт злиття</text>
+    <text x="380" y="205">index.html</text>
+    <text x="500" y="205">зображення</text>
+  </g>
+  <rect x="810" y="75" width="70" height="30" rx="6" fill="#3b82f6"/>
+  <text x="845" y="95" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">main</text>
+  <rect x="545" y="188" width="175" height="28" rx="6" fill="#10b981"/>
+  <text x="632" y="207" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">feature/start-page</text>
+  <g font-family="Consolas, 'Courier New', monospace" font-size="13" fill="#475569">
+    <text x="30" y="150" font-size="12">git switch -c feature/start-page</text>
+    <text x="655" y="140">git merge</text>
+  </g>
+  <text x="450" y="238" text-anchor="middle" font-size="13" fill="#64748b">Кожне коло — коміт із коротким хешем; гілка — рухомий вказівник на останній коміт</text>
+</svg>

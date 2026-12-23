@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 300" font-family="Segoe UI, Arial, sans-serif">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker>
+  </defs>
+  <rect width="800" height="300" fill="#ffffff"/>
+  <rect x="30" y="60" width="220" height="170" rx="14" fill="#eff6ff" stroke="#3b82f6" stroke-width="2"/>
+  <text x="140" y="95" text-anchor="middle" font-size="22" font-weight="700" fill="#1e3a8a">Клієнт</text>
+  <text x="140" y="125" text-anchor="middle" font-size="16" fill="#1e293b">браузер на пристрої</text>
+  <text x="140" y="150" text-anchor="middle" font-size="16" fill="#1e293b">користувача</text>
+  <rect x="65" y="170" width="150" height="40" rx="6" fill="#ffffff" stroke="#3b82f6"/>
+  <text x="140" y="196" text-anchor="middle" font-size="14" fill="#1e293b">Chrome, Firefox…</text>
+  <rect x="550" y="60" width="220" height="170" rx="14" fill="#ecfdf5" stroke="#10b981" stroke-width="2"/>
+  <text x="660" y="95" text-anchor="middle" font-size="22" font-weight="700" fill="#065f46">Сервер</text>
+  <text x="660" y="125" text-anchor="middle" font-size="16" fill="#1e293b">вебсервер</text>
+  <text x="660" y="150" text-anchor="middle" font-size="16" fill="#1e293b">з файлами сайту</text>
+  <rect x="585" y="170" width="150" height="40" rx="6" fill="#ffffff" stroke="#10b981"/>
+  <text x="660" y="196" text-anchor="middle" font-size="14" fill="#1e293b">Nginx, Apache…</text>
+  <line x1="260" y1="115" x2="540" y2="115" stroke="#334155" stroke-width="2.5" marker-end="url(#a)"/>
+  <text x="400" y="100" text-anchor="middle" font-size="16" fill="#1e3a8a" font-weight="600">1. HTTP-запит</text>
+  <text x="400" y="140" text-anchor="middle" font-size="13" fill="#475569">GET /index.html</text>
+  <line x1="540" y1="185" x2="260" y2="185" stroke="#334155" stroke-width="2.5" marker-end="url(#a)"/>
+  <text x="400" y="175" text-anchor="middle" font-size="16" fill="#065f46" font-weight="600">2. HTTP-відповідь</text>
+  <text x="400" y="210" text-anchor="middle" font-size="13" fill="#475569">200 OK + вміст HTML</text>
+  <text x="400" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#0f172a">Модель «клієнт — сервер»</text>
+  <text x="400" y="275" text-anchor="middle" font-size="14" fill="#475569">Клієнт завжди починає обмін, сервер лише відповідає на запити</text>
+</svg>

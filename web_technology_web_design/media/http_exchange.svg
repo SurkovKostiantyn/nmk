@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 330" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="900" height="330" fill="#ffffff"/>
+  <text x="225" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#1e3a8a">HTTP-запит</text>
+  <text x="675" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#065f46">HTTP-відповідь</text>
+  <g font-family="Consolas, 'Courier New', monospace" font-size="14" fill="#0f172a">
+    <rect x="20" y="45" width="410" height="40" fill="#dbeafe" stroke="#3b82f6"/>
+    <text x="32" y="70">GET /catalog.html HTTP/1.1</text>
+    <rect x="20" y="85" width="410" height="110" fill="#f1f5f9" stroke="#94a3b8"/>
+    <text x="32" y="110">Host: shop.example.com</text>
+    <text x="32" y="132">User-Agent: Mozilla/5.0 …</text>
+    <text x="32" y="154">Accept: text/html</text>
+    <text x="32" y="176">Accept-Language: uk</text>
+    <rect x="20" y="195" width="410" height="26" fill="#ffffff" stroke="#cbd5e1" stroke-dasharray="4 3"/>
+    <rect x="20" y="221" width="410" height="50" fill="#fef3c7" stroke="#d97706"/>
+    <text x="32" y="251" fill="#92400e">(для GET тіла немає)</text>
+    <rect x="470" y="45" width="410" height="40" fill="#d1fae5" stroke="#10b981"/>
+    <text x="482" y="70">HTTP/1.1 200 OK</text>
+    <rect x="470" y="85" width="410" height="110" fill="#f1f5f9" stroke="#94a3b8"/>
+    <text x="482" y="110">Content-Type: text/html; charset=utf-8</text>
+    <text x="482" y="132">Content-Length: 5120</text>
+    <text x="482" y="154">Cache-Control: max-age=3600</text>
+    <text x="482" y="176">Server: nginx</text>
+    <rect x="470" y="195" width="410" height="26" fill="#ffffff" stroke="#cbd5e1" stroke-dasharray="4 3"/>
+    <rect x="470" y="221" width="410" height="50" fill="#fef3c7" stroke="#d97706"/>
+    <text x="482" y="251">&lt;!DOCTYPE html&gt;&lt;html lang="uk"&gt;…</text>
+  </g>
+  <g font-size="13" fill="#334155" text-anchor="middle">
+    <text x="225" y="296">рядок запиту · заголовки · порожній рядок · тіло</text>
+    <text x="675" y="296">рядок стану · заголовки · порожній рядок · тіло</text>
+  </g>
+  <g font-size="12" fill="#64748b">
+    <text x="225" y="212" text-anchor="middle">порожній рядок</text>
+    <text x="675" y="212" text-anchor="middle">порожній рядок</text>
+  </g>
+</svg>
